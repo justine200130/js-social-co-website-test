@@ -1,6 +1,6 @@
 # JS Social Co. — Website Experiment
 
-A playful, editorial one-page website for JS Social Co., built with plain HTML, CSS, and JavaScript.
+A playful, editorial one-page website for JS Social Co., built with plain HTML, CSS, and JavaScript. The site includes expandable services, selected-work stories, the studio's creative approach, FAQs, and a project inquiry CTA.
 
 ## Preview locally
 
@@ -24,4 +24,6 @@ The site will be available at:
 
 ## Before using as the final site
 
-Replace the demo email address `hello@jssocialco.com` in `index.html` with the real JS Social Co. contact email.
+- Replace the demo email address `hello@jssocialco.com` in `index.html` with the real JS Social Co. contact email.
+- Replace the temporary text wordmark with the official JS Social Co. logo asset.
+- Add approved project screenshots, testimonials, and results as they become available.

@@ -17,7 +17,7 @@
 
     <header class="site-header" id="top">
       <a class="logo" href="#top" aria-label="JS Social Co. home">
-        <span>JS</span> SOCIAL CO.
+        <span class="logo-js">JS</span><span class="logo-name">SOCIAL CO.</span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
@@ -28,6 +28,7 @@
       <nav class="site-nav" id="site-nav" aria-label="Main navigation">
         <a href="#services">Services</a>
         <a href="#work">Selected work</a>
+        <a href="#approach">Approach</a>
         <a href="#about">About</a>
         <a class="nav-cta" href="#contact">Start a project <span>↗</span></a>
       </nav>
@@ -51,8 +52,8 @@
 
         <div class="hero-bottom reveal">
           <p>
-            We turn strategy, stories, and scroll-stopping design into social content
-            that makes brands feel impossible to ignore.
+            We don’t just make pretty posts. We find what people would actually care
+            about—then turn it into content worth stopping for.
           </p>
           <a class="round-link magnetic" href="#work" aria-label="See selected work">
             <span>See the<br />work</span>
@@ -99,31 +100,24 @@
           <h2 id="services-title">A whole social team,<br /><em>in one studio.</em></h2>
         </div>
 
+        <p class="interaction-note reveal">Click any service to see what is inside.</p>
         <div class="service-list">
-          <article class="service-item reveal">
-            <span class="service-number">01</span>
-            <h3>Social Strategy</h3>
-            <p>Positioning, pillars, content planning, campaigns, and a clear reason behind every post.</p>
-            <span class="service-icon" aria-hidden="true">◎</span>
-          </article>
-          <article class="service-item reveal">
-            <span class="service-number">02</span>
-            <h3>Content Creation</h3>
-            <p>Reels, carousels, graphics, captions, and concepts designed to earn the pause.</p>
-            <span class="service-icon" aria-hidden="true">✦</span>
-          </article>
-          <article class="service-item reveal">
-            <span class="service-number">03</span>
-            <h3>Social Management</h3>
-            <p>Consistent publishing, organized calendars, community care, and less chaos behind the scenes.</p>
-            <span class="service-icon" aria-hidden="true">↻</span>
-          </article>
-          <article class="service-item reveal">
-            <span class="service-number">04</span>
-            <h3>Creative Direction</h3>
-            <p>A distinct look, voice, and content system that makes every touchpoint feel unmistakably you.</p>
-            <span class="service-icon" aria-hidden="true">↗</span>
-          </article>
+          <details class="service-item reveal">
+            <summary><span class="service-number">01</span><h3>Social Strategy</h3><p>A clear reason behind every post—not a calendar filled for the sake of being busy.</p><span class="service-icon" aria-hidden="true">+</span></summary>
+            <div class="service-inside"><p>We define what your brand should say, who it should matter to, and how each idea supports the bigger picture.</p><ul><li>Brand positioning</li><li>Content pillars</li><li>Campaign planning</li><li>Monthly direction</li></ul></div>
+          </details>
+          <details class="service-item reveal">
+            <summary><span class="service-number">02</span><h3>Content Creation</h3><p>Ideas, visuals, captions, and reels that feel like content—not ads people are waiting to skip.</p><span class="service-icon" aria-hidden="true">+</span></summary>
+            <div class="service-inside"><p>From the first hook to the final CTA, we shape content around real audience behavior, brand personality, and the story behind what you sell.</p><ul><li>Reels</li><li>Carousels</li><li>Graphics</li><li>Captions</li><li>Creative concepts</li></ul></div>
+          </details>
+          <details class="service-item reveal">
+            <summary><span class="service-number">03</span><h3>Social Management</h3><p>Consistent publishing and organized systems, without your brand becoming repetitive or robotic.</p><span class="service-icon" aria-hidden="true">+</span></summary>
+            <div class="service-inside"><p>We turn scattered ideas into a working rhythm: planned content, organized approvals, thoughtful publishing, and room for timely ideas.</p><ul><li>Content calendars</li><li>Scheduling</li><li>Publishing</li><li>Community care</li><li>Reporting</li></ul></div>
+          </details>
+          <details class="service-item reveal">
+            <summary><span class="service-number">04</span><h3>Creative Direction</h3><p>A recognizable content world that still has enough range to stay interesting.</p><span class="service-icon" aria-hidden="true">+</span></summary>
+            <div class="service-inside"><p>We build the visual and verbal direction behind your content so every post can look different while still feeling unmistakably yours.</p><ul><li>Visual systems</li><li>Tone of voice</li><li>Shoot direction</li><li>Campaign worlds</li></ul></div>
+          </details>
         </div>
       </section>
 
@@ -137,84 +131,113 @@
         </div>
 
         <div class="work-grid">
-          <article class="project project-food reveal">
-            <div class="project-art" aria-hidden="true">
+          <details class="project project-food reveal">
+            <summary><div class="project-art" aria-hidden="true">
               <div class="paper-tag">AUTHENTIC<br />MEXICAN<br />STORIES</div>
               <div class="taco-shape"><span></span><span></span><span></span></div>
               <div class="project-stamp">GOOD FOOD<br />GOOD MOOD</div>
+              <span class="view-story">VIEW STORY ↗</span>
             </div>
             <div class="project-meta">
               <div><h3>Taco Tambayan</h3><p>Food storytelling • Social strategy</p></div>
-              <span>01</span>
-            </div>
-          </article>
+              <span>OPEN +</span>
+            </div></summary>
+            <div class="project-story"><p class="eyebrow">The content direction</p><h4>Making authentic Mexican food feel close, human, and worth craving.</h4><p>We build stories around more than what is on the plate: the people, culture, humor, care, and memories that make the food mean something. The goal is never just “here is a taco.” It is “here is why you will want to be part of this.”</p></div>
+          </details>
 
-          <article class="project project-fashion reveal">
-            <div class="project-art" aria-hidden="true">
+          <details class="project project-fashion reveal">
+            <summary><div class="project-art" aria-hidden="true">
               <div class="fashion-word">RÊVERIE</div>
               <div class="fashion-card">BETTER<br />VERSION<br />OF YOU</div>
               <div class="fashion-star">✦</div>
               <div class="fashion-label">CURATED WITH INTENTION</div>
+              <span class="view-story">VIEW STORY ↗</span>
             </div>
             <div class="project-meta">
               <div><h3>Rêverie</h3><p>Brand world • Content campaigns</p></div>
-              <span>02</span>
-            </div>
-          </article>
+              <span>OPEN +</span>
+            </div></summary>
+            <div class="project-story"><p class="eyebrow">The content direction</p><h4>Turning curated pieces into stories about confidence, intention, and becoming.</h4><p>Rêverie content starts with the person wearing the clothes—not the clothes sitting on a rack. We connect each piece to real routines, personal style, thoughtful gifting, and the feeling of becoming a better version of yourself.</p></div>
+          </details>
 
-          <article class="project project-jewelry reveal">
-            <div class="project-art" aria-hidden="true">
+          <details class="project project-jewelry reveal">
+            <summary><div class="project-art" aria-hidden="true">
               <div class="gem gem-one">◆</div>
               <div class="gem gem-two">◇</div>
               <div class="jewelry-copy">WHERE LUXURY<br /><i>meets</i> AFFORDABILITY</div>
               <div class="jewelry-caption">HIGH-END PIECES • FAIR PRICES</div>
+              <span class="view-story">VIEW STORY ↗</span>
             </div>
             <div class="project-meta">
               <div><h3>Shop on the Spot by Rose</h3><p>Luxury content • Social storytelling</p></div>
-              <span>03</span>
-            </div>
-          </article>
+              <span>OPEN +</span>
+            </div></summary>
+            <div class="project-story"><p class="eyebrow">The content direction</p><h4>Making fine jewelry feel fascinating, personal, and easier to understand.</h4><p>We turn gemstones, craftsmanship, live-selling moments, and rare pieces into educational and emotionally rich content. The brand keeps its luxury while sounding warm, knowledgeable, and genuinely grateful—not distant or intimidating.</p></div>
+          </details>
         </div>
       </section>
 
-      <section class="process section-pad" aria-labelledby="process-title">
+      <section class="process section-pad" id="approach" aria-labelledby="process-title">
         <div class="process-copy reveal">
-          <p class="eyebrow">How we think</p>
-          <h2 id="process-title">Not content<br />for content’s sake.</h2>
+          <p class="eyebrow">How we work</p>
+          <h2 id="process-title">We don’t post just to say<br /><em>we posted.</em></h2>
           <p>
-            Every idea starts with one question: why would someone care? Then we find the
-            story, design the moment, and make the next step feel natural.
+            Posting “whenever we remember” is not a content strategy. Neither is copying
+            a trend and hoping it fits.
           </p>
         </div>
         <ol class="process-steps">
-          <li class="reveal"><span>01</span><b>Find the human truth</b><small>What does your audience actually feel?</small></li>
-          <li class="reveal"><span>02</span><b>Shape the story</b><small>What makes the idea worth remembering?</small></li>
-          <li class="reveal"><span>03</span><b>Design the scroll-stop</b><small>How do we make it impossible to miss?</small></li>
-          <li class="reveal"><span>04</span><b>Build consistency</b><small>How does one good post become a strong brand?</small></li>
+          <li class="reveal"><span>01</span><b>Listen before we create</b><small>We learn the business, audience, pressure points, and what has already been tried.</small></li>
+          <li class="reveal"><span>02</span><b>Research beyond the obvious</b><small>We study competitors, creators, other industries, international brands, culture, and everyday behavior.</small></li>
+          <li class="reveal"><span>03</span><b>Find the idea worth caring about</b><small>Why would someone pause, relate, remember, share, or take the next step?</small></li>
+          <li class="reveal"><span>04</span><b>Make it unmistakably yours</b><small>We reinterpret the idea through your voice, visuals, story, and real customer experience.</small></li>
+          <li class="reveal"><span>05</span><b>Learn, refine, repeat</b><small>We keep what works and turn strong individual posts into a stronger brand.</small></li>
         </ol>
       </section>
 
       <section class="about section-pad" id="about" aria-labelledby="about-title">
-        <div class="about-note reveal" aria-hidden="true">SMALL STUDIO.<br />BIG BRAND ENERGY. ✦</div>
+        <div class="about-note reveal" aria-hidden="true">REAL BUSINESSES.<br />REAL PRESSURE.<br />REAL CONTENT. ✦</div>
         <div class="about-main reveal">
           <p class="eyebrow">About JS Social Co.</p>
           <h2 id="about-title">
-            Built for brands<br />with something <em>real</em><br />to say.
+            Built inside real businesses—<br />not only on <em>moodboards.</em>
           </h2>
           <div class="about-copy">
             <p>
-              JS Social Co. is a strategy-led creative studio helping brands show up with
-              more clarity, personality, and purpose.
+              We know what it is like to need tomorrow’s post today, sell without sounding
+              pushy, keep several brands distinct, and still make every idea feel intentional.
             </p>
             <p>
-              We believe the best marketing doesn’t feel like interruption. It feels like
-              recognition: “This gets me. This is for me.”
+              Our work balances creativity with the realities behind the screen: time, people,
+              approvals, sales, consistency, and the tiny decisions that keep a brand alive.
             </p>
           </div>
         </div>
         <div class="about-values reveal">
           <span>Curious always</span><span>People before products</span>
           <span>Original, not ordinary</span><span>Strategy before noise</span>
+        </div>
+        <p class="values-note reveal">These are principles, not links. They guide the work behind every clickable thing you see.</p>
+      </section>
+
+      <section class="originality section-pad">
+        <p class="eyebrow reveal">Original—not isolated</p>
+        <blockquote class="reveal">“Is there something useful in this idea that we can reinterpret for the brand?”</blockquote>
+        <div class="originality-copy reveal"><p>Good ideas can come from anywhere: international brands, creators, advertising, everyday observations, or industries with nothing obvious in common with yours.</p><p>We do not copy the surface. We study why an idea works, keep what is useful, and rebuild it around your own voice, people, story, and purpose.</p></div>
+      </section>
+
+      <section class="fit section-pad">
+        <p class="eyebrow reveal">We may be a good fit if…</p>
+        <div class="fit-grid"><h2 class="reveal">You want more than someone who can “just post.”</h2><ul class="reveal"><li>You have a good brand, but the content does not show it yet.</li><li>You are tired of guessing what to post every day.</li><li>You want strategy and creativity—not one without the other.</li><li>You care about sounding human, distinct, and genuinely useful.</li></ul></div>
+      </section>
+
+      <section class="faq section-pad">
+        <div><p class="eyebrow reveal">Before you ask</p><h2 class="reveal">A few honest answers.</h2></div>
+        <div class="faq-list reveal">
+          <details><summary>Do you only work with certain industries?<span>+</span></summary><p>No. Our current work crosses food, fashion, retail, and fine jewelry. What matters is whether the brand has something real to say and is willing to build it intentionally.</p></details>
+          <details><summary>Do you only make graphics?<span>+</span></summary><p>No. Visuals are one part of the system. We also work on strategy, research, story, concepts, captions, reels, content planning, and creative direction.</p></details>
+          <details><summary>Can you manage the whole social account?<span>+</span></summary><p>Yes, depending on scope. We can support ongoing strategy, creation, planning, publishing, and community care—or focus on the part your team needs most.</p></details>
+          <details><summary>What happens after I inquire?<span>+</span></summary><p>We start with your brand, goals, current challenges, and what support would actually make a difference. Then we recommend a scope instead of forcing every business into the same package.</p></details>
         </div>
       </section>
 
@@ -234,7 +257,7 @@
     </main>
 
     <footer class="site-footer">
-      <a class="logo footer-logo" href="#top"><span>JS</span> SOCIAL CO.</a>
+      <a class="logo footer-logo" href="#top"><span class="logo-js">JS</span><span class="logo-name">SOCIAL CO.</span></a>
       <p>Socials worth stopping for.</p>
       <p>© <span id="year"></span> JS Social Co.</p>
     </footer>
